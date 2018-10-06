@@ -4,6 +4,7 @@
 
   * [Usage](https://github.com/MurhafSousli/ngx-progressbar/wiki/Usage)
   * [API](https://github.com/MurhafSousli/ngx-progressbar/wiki/APIs)
+  * [Global config](https://github.com/MurhafSousli/ngx-progressbar/wiki/Global-config)
   * [Multiple progress bar](https://github.com/MurhafSousli/ngx-progressbar/wiki/Multiple-progress-bars)
   * [Integration](https://github.com/MurhafSousli/ngx-progressbar/wiki/Integration)
   * [Styling](https://github.com/MurhafSousli/ngx-progressbar/wiki/Styling)
