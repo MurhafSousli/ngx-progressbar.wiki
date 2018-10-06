@@ -1,6 +1,6 @@
 ### Overview
 
-If you need the progress bar to start for navigating between your app routes, add this module
+Use this plugin to start and complete the progress bar with your router navigating.
 
 ### Installation
 
@@ -32,7 +32,7 @@ import { NgProgressRouterModule } from '@ngx-progressbar/router';
 })
 ```
 
-And just put the component in your **AppComponent** template
+And just add the progress bar component in your template
 
 ```html
 <ng-progress></ng-progress>
