@@ -12,8 +12,6 @@ $ npm i -S @ngx-progressbar/core
 yarn add @ngx-progressbar/core
 ```
 
-[stackblitz](https://stackblitz.com/edit/ngx-progressbar)
-
 ### Usage
 
 Import `NgProgressModule` in the root module
@@ -95,3 +93,5 @@ export class HomeComponent {
   }
 }
 ```
+
+See [Stackblitz example](https://stackblitz.com/edit/ngx-progressbar)
