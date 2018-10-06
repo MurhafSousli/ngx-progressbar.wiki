@@ -42,6 +42,6 @@ The progress will start and complete automatically with your HTTP requests. no n
 | Name               | Default     | Description                                                |
 | ------------------ | :---------: | ---------------------------------------------------------- |
 | **id**             | root        | *Progress bar ID.*                                         |
-| **silentApis**     | []          | *Array of silent APIs which will be ignored.*              |
+| **silentApis**     | [ ]         | *Array of silent APIs which will be ignored.*              |
 
 See [Http stackblitz](https://stackblitz.com/edit/ngx-progressbar-http)
