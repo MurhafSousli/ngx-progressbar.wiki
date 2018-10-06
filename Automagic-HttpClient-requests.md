@@ -35,7 +35,7 @@ And just put the component in your template
 <ng-progress></ng-progress>
 ```
 
-The progress will start and complete automatically with your HTTP requests. no need to use `NgProgress` service to call `start()`/`complete()` manually.
+The progress will start and complete automatically with your HTTP requests. no need to call `start()`/`complete()` manually.
 
 **NgProgressHttpConfig API**
 
