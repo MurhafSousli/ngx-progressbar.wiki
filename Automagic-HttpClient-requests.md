@@ -1,3 +1,7 @@
+### Overview
+
+Use this plugin to start and complete the progress bar with your HTTP requests.
+
 ### Installation
 
 **NPM**
@@ -34,8 +38,6 @@ And just add the progress bar component in your template
 ```html
 <ng-progress></ng-progress>
 ```
-
-The progress will start and complete automatically with your HTTP requests. no need to call `start()`/`complete()` manually.
 
 **NgProgressHttpConfig API**
 
