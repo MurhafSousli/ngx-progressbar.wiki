@@ -29,7 +29,7 @@ import { NgProgressHttpModule } from '@ngx-progressbar/http';
 })
 ```
 
-And just put the component in your template
+And just add the progress bar component in your template
 
 ```html
 <ng-progress></ng-progress>
