@@ -4,7 +4,7 @@
 ```html
 <ng-progress [direction]="'ltr+'" [min]="20" [max]="1" [speed]="200"  [trickleSpeed]="300"
              [spinner]="true" [spinnerPosition]="'left'" [thick]="false" [meteor]="true"
-             [color]="'red'" [ease]="'linear'"></ng-progress>
+             [color]="'red'" [ease]="'linear'" [fixed]="true"></ng-progress>
 ```
 
 | Name                  | Default       | Description                                                |
