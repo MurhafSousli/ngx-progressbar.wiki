@@ -28,7 +28,9 @@ import { NgProgressModule } from '@ngx-progressbar/core';
 
  > You can set [global config](https://github.com/MurhafSousli/ngx-progressbar/wiki/Global-config) for all progress bars using `NgProgressModule.forRoot(config)`.
 
-## Example 1: Accessing the progress bar from the template
+After you imported `NgProgressModule` in your root module, you can now use the component `<ng-progress>` and there are 3 ways to use the progress bar:
+
+## Example 1: Directly from the template
 
 ```html
 <ng-progress #progressBar></ng-progress>
@@ -36,7 +38,7 @@ import { NgProgressModule } from '@ngx-progressbar/core';
 <button (click)="progressBar.complete()">Complete</button>
 ```
 
-## Example 2: Accessing the progress bar from parent component
+## Example 2: Using `ViewChild`
 
 ```ts
 @Component({
@@ -55,7 +57,7 @@ export class HomeComponent implements AfterViewInit {
 }  
 ```
 
-## Example 3: Accessing the progress bar from anywhere
+## Example 3: Using the service
 
 ```ts
 @Component({
