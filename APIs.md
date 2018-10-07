@@ -1,10 +1,13 @@
 
 ## NgProgress Component
 
+Here is the options (inputs, outputs, functions) that you can use with `<ng-progress>` component 
+
 ```html
 <ng-progress [direction]="'ltr+'" [min]="20" [max]="1" [speed]="200"  [trickleSpeed]="300"
              [spinner]="true" [spinnerPosition]="'left'" [thick]="false" [meteor]="true"
-             [color]="'red'" [ease]="'linear'" [fixed]="true"></ng-progress>
+             [color]="'red'" [ease]="'linear'" [fixed]="true"
+             (started)="onStarted()" (complete)="onComplete()"></ng-progress>
 ```
 
 | Name                  | Default       | Description                                                |
@@ -43,10 +46,11 @@
 | NgProgressRef.**set(n)**      | *Sets a percentage n (where n is between 0-100).*     |
 | NgProgressRef.**inc(n)**      | *Increments by n (where n is between 0-100).*         |
 | NgProgressRef.**complete()**  | *Completes the progress.*                             |
+| NgProgressRef.**destroy()**   | *Deletes the `progressRef` instance.*                 |
 | NgProgressRef.**started**     | *Stream that emits when the progress has started.*    |
 | NgProgressRef.**completed**   | *Stream that emits when the progress has completed.*  |
 | NgProgressRef.**isStarted**   | *Checks if the progress has started.*                 |
-| NgProgressRef.**state$**      | *Stream that emits when progress has changed.*        |
+| NgProgressRef.**state**       | *Stream that emits when progress has changed.*        |
 
 ***
 
