@@ -40,17 +40,20 @@ Here is the options (inputs, outputs, functions) that you can use with `<ng-prog
 
 ## NgProgressRef Class
 
-| Name                          | Description                                           |
-| ----------------------------- | ----------------------------------------------------- |
-| NgProgressRef.**start()**     | *Starts the progress.*                                |
-| NgProgressRef.**set(n)**      | *Sets a percentage n (where n is between 0-100).*     |
-| NgProgressRef.**inc(n)**      | *Increments by n (where n is between 0-100).*         |
-| NgProgressRef.**complete()**  | *Completes the progress.*                             |
-| NgProgressRef.**destroy()**   | *Deletes the `progressRef` instance.*                 |
-| NgProgressRef.**started**     | *Stream that emits when the progress has started.*    |
-| NgProgressRef.**completed**   | *Stream that emits when the progress has completed.*  |
-| NgProgressRef.**isStarted**   | *Checks if the progress has started.*                 |
-| NgProgressRef.**state**       | *Stream that emits when progress has changed.*        |
+It expose the same functions the component does, 
+
+| Name                                | Description                                           |
+| ----------------------------------- | ----------------------------------------------------- |
+| NgProgressRef.**state**             | *Stream that emits when progress has changed.*        |
+| NgProgressRef.**started**           | *Stream that emits when the progress has started.*    |
+| NgProgressRef.**completed**         | *Stream that emits when the progress has completed.*  |
+| NgProgressRef.**isStarted**         | *Checks if the progress has started.*                 |
+| NgProgressRef.**start()**           | *Starts the progress.*                                |
+| NgProgressRef.**set(n)**            | *Sets a percentage n (where n is between 0-100).*     |
+| NgProgressRef.**inc(n)**            | *Increments by n (where n is between 0-100).*         |
+| NgProgressRef.**complete()**        | *Completes the progress.*                             |
+| NgProgressRef.**destroy()**         | *Deletes the `progressRef` instance.*                 |
+| NgProgressRef.**setConfig(config)** | *Sets the progress bar config.*                       |
 
 ***
 
