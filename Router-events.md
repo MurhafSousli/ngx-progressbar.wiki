@@ -7,13 +7,13 @@ Use this plugin to start and complete the progress bar with your router navigati
 **NPM**
 
 ```
-$ npm i -S @ngx-progressbar/core @ngx-progressbar/router
+npm i -S @ngx-progressbar/core @ngx-progressbar/router
 ```
 
 **YARN**
 
 ```
-$ yarn add @ngx-progressbar/core @ngx-progressbar/router
+yarn add @ngx-progressbar/core @ngx-progressbar/router
 ```
 
 ### Usage
