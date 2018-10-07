@@ -7,13 +7,13 @@ Use this plugin to start and complete the progress bar with your HTTP requests.
 **NPM**
 
 ```
-$ npm i -S @ngx-progressbar/core @ngx-progressbar/http
+npm i -S @ngx-progressbar/core @ngx-progressbar/http
 ```
 
 **YARN**
 
 ```
-$ yarn add @ngx-progressbar/core @ngx-progressbar/http
+yarn add @ngx-progressbar/core @ngx-progressbar/http
 ```
 
 ### Usage
