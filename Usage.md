@@ -3,7 +3,7 @@
 **NPM**
 
 ```
-$ npm i -S @ngx-progressbar/core
+npm i -S @ngx-progressbar/core
 ```
 
 **YARN**
