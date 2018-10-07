@@ -1,6 +1,6 @@
 ### Overview
 
-Use this plugin to start and complete the progress bar with your router navigating.
+Use this plugin to start and complete the progress bar with your router navigation.
 
 ### Installation
 
