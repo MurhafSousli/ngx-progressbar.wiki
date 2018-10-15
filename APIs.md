@@ -1,7 +1,7 @@
 
 ## NgProgress Component
 
-Here is the options (inputs, outputs, functions) that you can use with `<ng-progress>` component 
+Here are the options (inputs, outputs, functions) that you can use with `<ng-progress>` component 
 
 ```html
 <ng-progress [direction]="'ltr+'" [min]="20" [max]="1" [speed]="200"  [trickleSpeed]="300"
