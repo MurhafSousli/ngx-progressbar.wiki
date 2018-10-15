@@ -11,6 +11,6 @@
 
 - **Automagic features**
 
-  * [HttpClients requests](https://github.com/MurhafSousli/ngx-progressbar/wiki/HttpClient-requests)
+  * [HttpClient requests](https://github.com/MurhafSousli/ngx-progressbar/wiki/HttpClient-requests)
   * [Router events](https://github.com/MurhafSousli/ngx-progressbar/wiki/Router-events)
 
