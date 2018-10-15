@@ -40,7 +40,7 @@ Here is the options (inputs, outputs, functions) that you can use with `<ng-prog
 
 ## NgProgressRef Class
 
-It expose the same functions the component does, 
+This class is responsible for increasing the progress value, you probably have no use for it unless you want to integrate it with your custom progress bar component, see the [Integration Section](https://github.com/MurhafSousli/ngx-progressbar/wiki/Integration)
 
 | Name                                | Description                                           |
 | ----------------------------------- | ----------------------------------------------------- |
@@ -59,7 +59,7 @@ It expose the same functions the component does,
 
 ## NgProgress Service
 
-NgProgress Service is used to control the progress bar(s) from anywhere in the app
+This service is used to get any progress bar(s) instance `NgProgressRef` in your app
 
 | Name                           | Description                                           |
 | ------------------------------ | ----------------------------------------------------- |
