@@ -1,4 +1,4 @@
-You can integrate any progress bar or spinner by subscribing to `NgProgress.state$`, here is an example of using Material progress bar
+You can integrate any progress bar or spinner by subscribing to `NgProgressRef.state`, here is an example of using Material progress bar
 
 ```ts
 import { Component, OnInit, OnDestroy } from '@angular/core';
