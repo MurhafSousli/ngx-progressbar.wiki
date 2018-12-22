@@ -26,8 +26,8 @@ import { NgProgressRouterModule } from '@ngx-progressbar/router';
 @NgModule({
   imports: [
     RouterModule.forRoot(...),
-    NgProgressModule.forRoot(),
-    NgProgressRouterModule.forRoot()
+    NgProgressModule,
+    NgProgressRouterModule
   ],
 })
 ```
@@ -37,6 +37,8 @@ And just add the progress bar component in your template
 ```html
 <ng-progress></ng-progress>
 ```
+
+Use `NgProgressRouterModule.withConfig({...})` to set the following config
 
 **NgProgressRouterConfig API**
 
