@@ -27,8 +27,8 @@ import { NgProgressHttpModule } from '@ngx-progressbar/http';
   imports: [
     // ...
     HttpClientModule,
-    NgProgressModule.forRoot(),
-    NgProgressHttpModule.forRoot()
+    NgProgressModule,
+    NgProgressHttpModule
   ]
 })
 ```
