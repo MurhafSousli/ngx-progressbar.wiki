@@ -7,7 +7,7 @@ import { NgProgressModule } from '@ngx-progressbar/core';
 
 @NgModule({
   imports: [
-    NgProgressModule.forRoot({
+    NgProgressModule.withConfig({
       trickleSpeed: 200,
       min: 20,
       meteor: false
