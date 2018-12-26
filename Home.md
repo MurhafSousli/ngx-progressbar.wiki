@@ -27,7 +27,7 @@ Older versions:
 
 ## Support
 
-Please give **NgxProgress** a :star: 
+Please give this progress bar a :star: 
 
 [![npm](https://c5.patreon.com/external/logo/become_a_patron_button.png)](https://www.patreon.com/bePatron?u=5594898)
 
