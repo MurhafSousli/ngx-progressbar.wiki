@@ -7,7 +7,7 @@ import { NgProgress, progressRef } from '@ngx-progressbar/core';
 @Component({
   selector: 'app',
   template: `
-   <ng-container *ngIf="progressRef.state | async; let state">
+   <ng-container *ngIf="progressRef.state | async as state">
       <mat-progress-bar *ngIf="state.active" [value]="state.value"></mat-progress-bar>
    </ng-container>
   `
