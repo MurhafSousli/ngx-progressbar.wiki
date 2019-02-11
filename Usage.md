@@ -14,21 +14,21 @@ yarn add @ngx-progressbar/core
 
 ### Usage
 
-Import `NgProgressModule` in the root module
+Import `NgProgressModule`
 
 ```ts
 import { NgProgressModule } from '@ngx-progressbar/core';
 
 @NgModule({
   imports: [
-    NgProgressModule.forRoot()
+    NgProgressModule
   ]
 })
 ```
 
- > You can set [global config](https://github.com/MurhafSousli/ngx-progressbar/wiki/Global-config) for all progress bars using `NgProgressModule.forRoot(config)`.
+ > You can set [global config](https://github.com/MurhafSousli/ngx-progressbar/wiki/Global-config) for all progress bars using `NgProgressModule.withConfig(config)`.
 
-After you imported `NgProgressModule` in your root module, you can now use the component `<ng-progress>` and there are 3 ways to use the progress bar:
+After you imported `NgProgressModule`, you can now use the component `<ng-progress>` and there are 3 ways to use the progress bar:
 
 ## Example 1: Directly from the template
 
@@ -57,13 +57,13 @@ export class HomeComponent implements AfterViewInit {
 }  
 ```
 
-## Example 3: Using the service
+## Example 3: Using `NgProgress` service
 
 ```ts
 @Component({
   selector: 'app-header',
   template: `
-    <ng-progress></ng-progress>
+    <ng-progress id="myProgress"></ng-progress>
   `
 })
 export class HeaderComponent {
@@ -79,7 +79,7 @@ export class HomeComponent {
   }
   
   ngOnInit() {
-    this.progressRef = progress.ref();
+    this.progressRef = progress.ref('myProgress');
   }
 
   startLoading() {
