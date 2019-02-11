@@ -38,7 +38,7 @@ After you imported `NgProgressModule`, you can now use the component `<ng-progre
 <button (click)="progressBar.complete()">Complete</button>
 ```
 
-## Example 2: Using `ViewChild`
+## Example 2: Using the component reference with `ViewChild`
 
 ```ts
 @Component({
