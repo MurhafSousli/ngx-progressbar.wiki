@@ -55,7 +55,7 @@ See [routing stackblitz](https://stackblitz.com/edit/ngx-progressbar-router)
 ### Custom router events
 
 ```ts
-import { RouterModule, GuardsCheckEnd, GuardsCheckStart } from '@angular/router';
+import { RouterModule, GuardsCheckEnd, NavigationEnd } from '@angular/router';
 import { NgProgressModule } from '@ngx-progressbar/core';
 import { NgProgressRouterModule } from '@ngx-progressbar/router';
 
@@ -64,7 +64,7 @@ import { NgProgressRouterModule } from '@ngx-progressbar/router';
     RouterModule.forRoot(),
     NgProgressModule,
     NgProgressRouterModule.withConfig({
-      startEvents: [GuardsCheckStart],
+      startEvents: [GuardsCheckEnd],
       completeEvents: [NavigationEnd],
       delay: 1000,
       id: 'router-progressbar'
