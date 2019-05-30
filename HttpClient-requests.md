@@ -54,7 +54,7 @@ There are 2 ways to ignore http requests
 
 ### 1. Ignore a specific http requests
 
- >  This feature is works in v5.3.0 and above
+ >  This feature is available in v5.3.0 and above
 
 Use `HttpHeaders` to ignore a specific http request, Append `ignoreProgressBar` to request's headers
 
