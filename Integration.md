@@ -5,14 +5,14 @@ import { Component, OnInit, OnDestroy } from '@angular/core';
 import { NgProgress, progressRef } from '@ngx-progressbar/core';
 
 @Component({
-  selector: 'app',
+  selector: 'custom-progress-bar',
   template: `
    <ng-container *ngIf="progressRef.state | async as state">
       <mat-progress-bar *ngIf="state.active" [value]="state.value"></mat-progress-bar>
    </ng-container>
   `
 })
-export class App implements OnInit, OnDestroy {
+export class CustomProgressBar implements OnInit, OnDestroy {
 
   progressRef: NgProgressRef;
 
