@@ -61,16 +61,10 @@ export class HomeComponent implements AfterViewInit {
 
 ```ts
 @Component({
-  selector: 'app-header',
+  selector: 'app-home',
   template: `
     <ng-progress id="myProgress"></ng-progress>
   `
-})
-export class HeaderComponent {
-}
-
-@Component({
-  selector: 'app-home'
 })
 export class HomeComponent {
 
