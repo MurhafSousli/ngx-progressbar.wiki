@@ -1,6 +1,6 @@
 ### Installation
 
-**NPM**
+Install it with **npm**
 
 ```
 npm i ngx-progressbar
