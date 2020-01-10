@@ -1,4 +1,4 @@
-### Installation
+## Installation
 
 Install it with **npm**
 
@@ -6,7 +6,7 @@ Install it with **npm**
 npm i ngx-progressbar
 ```
 
-### Usage
+## Usage
 
 Import `NgProgressModule`
 
