@@ -2,26 +2,12 @@
 
 Use this plugin to start and complete the progress bar with your router navigation.
 
-### Installation
-
-**NPM**
-
-```
-npm i -S @ngx-progressbar/core @ngx-progressbar/router
-```
-
-**YARN**
-
-```
-yarn add @ngx-progressbar/core @ngx-progressbar/router
-```
-
 ### Usage
 
 ```ts
 import { RouterModule } from '@angular/router';
-import { NgProgressModule } from '@ngx-progressbar/core';
-import { NgProgressRouterModule } from '@ngx-progressbar/router';
+import { NgProgressModule } from 'ngx-progressbar';
+import { NgProgressRouterModule } from 'ngx-progressbar/router';
 
 @NgModule({
   imports: [
