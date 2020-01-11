@@ -2,15 +2,17 @@
 
 - **Progress bar**
 
-  * [Usage](https://github.com/MurhafSousli/ngx-progressbar/wiki/Usage)
-  * [API](https://github.com/MurhafSousli/ngx-progressbar/wiki/APIs)
-  * [Global config](https://github.com/MurhafSousli/ngx-progressbar/wiki/Global-config)
-  * [Multiple progress bar](https://github.com/MurhafSousli/ngx-progressbar/wiki/Multiple-progress-bars)
-  * [Integration](https://github.com/MurhafSousli/ngx-progressbar/wiki/Integration)
-  * [Styling](https://github.com/MurhafSousli/ngx-progressbar/wiki/Styling)
+  * [Usage](Usage)
+  * [API](APIs)
+  * [Global config](Global-config)
+  * [Multiple progress bar](Multiple-progress-bars)
+  * [Integration](Integration)
+  * [Styling](Styling)
 
 - **Automagic features**
 
-  * [HttpClient requests](https://github.com/MurhafSousli/ngx-progressbar/wiki/HttpClient-requests)
-  * [Router events](https://github.com/MurhafSousli/ngx-progressbar/wiki/Router-events)
+  * [HttpClient requests](HttpClient-requests)
+  * [Router events](Router-events)
+
+- [Migration from v5 to v6](Migration-from-v5-to-v6)
 
