@@ -1,6 +1,6 @@
 ### Overview
 
-Use this plugin to start and complete the progress bar with your HTTP requests.
+Use this module to start/complete the progress bar with your HTTP requests.
 
 ### Usage
 
