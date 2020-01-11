@@ -1,23 +1,17 @@
-### Installation
+## Installation
 
-**NPM**
-
-```
-npm i -S @ngx-progressbar/core
-```
-
-**YARN**
+Install it with **npm**
 
 ```
-yarn add @ngx-progressbar/core
+npm i ngx-progressbar
 ```
 
-### Usage
+## Usage
 
 Import `NgProgressModule`
 
 ```ts
-import { NgProgressModule } from '@ngx-progressbar/core';
+import { NgProgressModule } from 'ngx-progressbar';
 
 @NgModule({
   imports: [
