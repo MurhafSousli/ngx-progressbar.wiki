@@ -2,7 +2,7 @@ You can integrate any progress bar or spinner by subscribing to `NgProgressRef.s
 
 ```ts
 import { Component, OnInit, OnDestroy } from '@angular/core';
-import { NgProgress, progressRef } from '@ngx-progressbar/core';
+import { NgProgress, progressRef } from 'ngx-progressbar';
 
 @Component({
   selector: 'custom-progress-bar',
