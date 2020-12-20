@@ -32,7 +32,7 @@ And just add the progress bar component in your template
 | **id**             | root        | *Progress bar ID.*                                         |
 | **silentApis**     | [ ]         | *Array of silent APIs which will be ignored.*              |
 
-See [Http stackblitz](https://stackblitz.com/edit/ngx-progressbar-http)
+See [demo stackblitz](https://stackblitz.com/edit/ngx-progressbar)
 
 ## Ignore HTTP requests
 
