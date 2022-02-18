@@ -1,4 +1,4 @@
-- **[Home](https://github.com/MurhafSousli/ngx-gallery/wiki)**
+- **[Home](https://github.com/MurhafSousli/ngx-progressbar/wiki)**
 
 - **Progress bar**
 
