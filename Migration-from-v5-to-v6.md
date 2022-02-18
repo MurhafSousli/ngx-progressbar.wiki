@@ -1,6 +1,6 @@
 ### Before
 
-Before version 6, there were 3 packages each one published in its own npm package
+Before version 6, there were 3 packages each one published in its own under one domain package
 
 `npm i @ngx-progressbar/core @ngx-progressbar/http @ngx-progressbar/router`
 
