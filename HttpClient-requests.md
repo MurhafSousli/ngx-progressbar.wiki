@@ -92,6 +92,8 @@ https://domain.com/reviews     ===> will NOT be ignored
 
 ### 3. Ignore requests using `matcher` option
 
+> The `matcher` option was introduced in version >= 8
+
 ```ts
 @NgModule({
   imports: [
