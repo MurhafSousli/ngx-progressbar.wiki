@@ -5,16 +5,13 @@ Use this module to start/complete the progress bar with your HTTP requests.
 ### Usage
 
 ```ts
-import { NgProgressModule } from 'ngx-progressbar';
 import { NgProgressHttpModule } from 'ngx-progressbar/http';
 
-@NgModule({
-  imports: [
-    // ...
-    NgProgressModule,
-    NgProgressHttpModule
+bootstrapApplication(AppComponent, {
+  providers: [
+    importProvidersFrom(NgProgressHttpModule)
   ]
-})
+}).catch(err => console.error(err));
 ```
 
 And just add the progress bar component in your template
@@ -53,14 +50,35 @@ this.http.get(URL, { headers }).subscribe(...);
 **Example:** Let's say we want to ignore all the requests for `https://api.domain.com`
 
 ```ts
-@NgModule({
-  imports: [
-    NgProgressModule,
-    NgProgressHttpModule.withConfig({
-      silentApis: ['https://api.domain.com']
-    })
+import { NgProgressHttpModule } from 'ngx-progressbar/http';
+
+bootstrapApplication(AppComponent, {
+  providers: [
+    importProvidersFrom(
+      NgProgressHttpModule.withConfig({
+        silentApis: ['https://api.domain.com']
+      })
+    )
   ]
-})
+}).catch(err => console.error(err));
+```
+
+Or
+
+```ts
+import { NgProgressHttpModule, NG_PROGRESS_HTTP_CONFIG } from 'ngx-progressbar/http';
+
+bootstrapApplication(AppComponent, {
+  providers: [
+    importProvidersFrom(NgProgressHttpModule),
+    {
+      provide: NG_PROGRESS_HTTP_CONFIG,
+      useValue: {
+        silentApis: ['https://api.domain.com']
+      }
+    }
+  ]
+}).catch(err => console.error(err));
 ```
 
 > **NOTE:**
