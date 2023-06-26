@@ -9,7 +9,8 @@ import { NgProgressHttpModule } from 'ngx-progressbar/http';
 
 bootstrapApplication(AppComponent, {
   providers: [
-    importProvidersFrom(NgProgressHttpModule)
+    importProvidersFrom(NgProgressHttpModule),
+    provideHttpClient(withInterceptorsFromDi())
   ]
 })
 ```
@@ -58,7 +59,8 @@ bootstrapApplication(AppComponent, {
       NgProgressHttpModule.withConfig({
         silentApis: ['https://api.domain.com']
       })
-    )
+    ),
+    provideHttpClient(withInterceptorsFromDi())
   ]
 })
 ```
@@ -71,6 +73,7 @@ import { NgProgressHttpModule, NG_PROGRESS_HTTP_CONFIG } from 'ngx-progressbar/h
 bootstrapApplication(AppComponent, {
   providers: [
     importProvidersFrom(NgProgressHttpModule),
+    provideHttpClient(withInterceptorsFromDi()),
     {
       provide: NG_PROGRESS_HTTP_CONFIG,
       useValue: {
