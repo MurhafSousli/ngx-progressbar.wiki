@@ -81,13 +81,7 @@ bootstrapApplication(AppComponent, {
 })
 ```
 
-> **NOTE:**
->
-> Before version 8, `silentApis` used to check the url using `url.startsWith()`
->
-> After version >= 8, `silentApis` checks the url using `url.includes()`
-
-**Example:** After version v8, ignore all requests that contains `users` in their API
+**Example:** Ignore all requests that contains `users` in their API
 
 ```ts
 import { NgProgressHttpModule } from 'ngx-progressbar/http';
