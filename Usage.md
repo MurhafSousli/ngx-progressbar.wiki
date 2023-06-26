@@ -8,38 +8,41 @@ npm i ngx-progressbar
 
 ## Usage
 
+### Example 1: Directly from the template
+
 Import `NgProgressModule`
 
 ```ts
 import { NgProgressModule } from 'ngx-progressbar';
 
-@NgModule({
-  imports: [
-    NgProgressModule
-  ]
+@Component({
+  selector: 'app-root',
+  template: `
+    <ng-progress #progressBar></ng-progress>
+    <button (click)="progressBar.start()">Start</button>
+    <button (click)="progressBar.complete()">Complete</button>
+  `,
+  styleUrls: ['./app.component.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  standalone: true,
+  imports: [NgProgressModule]
 })
+export class AppComponent {
+}
 ```
 
- > You can set [global config](https://github.com/MurhafSousli/ngx-progressbar/wiki/Global-config) for all progress bars using `NgProgressModule.withConfig(config)`.
-
-After you imported `NgProgressModule`, you can now use the component `<ng-progress>` and there are 3 ways to use the progress bar:
-
-## Example 1: Directly from the template
-
-```html
-<ng-progress #progressBar></ng-progress>
-<button (click)="progressBar.start()">Start</button>
-<button (click)="progressBar.complete()">Complete</button>
-```
-
-## Example 2: Using the component reference with `ViewChild`
+### Example 2: Using the component reference with `ViewChild`
 
 ```ts
+import { NgProgressModule, NgProgressComponent } from 'ngx-progressbar';
+
 @Component({
   selector: 'app-home',
   template: `
     <ng-progress></ng-progress>
-  `
+  `,
+  standalone: true,
+  imports: [NgProgressModule]
 })
 export class HomeComponent implements AfterViewInit {
 
@@ -51,14 +54,18 @@ export class HomeComponent implements AfterViewInit {
 }  
 ```
 
-## Example 3: Using `NgProgress` service
+### Example 3: Using `NgProgress` service
 
 ```ts
+import { NgProgressModule, NgProgress, NgProgressRef } from 'ngx-progressbar';
+
 @Component({
   selector: 'app-home',
   template: `
     <ng-progress id="myProgress"></ng-progress>
-  `
+  `,
+  standalone: true,
+  imports: [NgProgressModule]
 })
 export class HomeComponent {
 
