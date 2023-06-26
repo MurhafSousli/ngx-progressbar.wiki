@@ -3,17 +3,20 @@ You can override the default config for all progress bars in **NgProgressModule*
 **Example:**
 
 ```ts
-import { NgProgressModule } from '@ngx-progressbar/core';
+import { NG_PROGRESS_CONFIG} from 'ngx-progressbar';
 
-@NgModule({
-  imports: [
-    NgProgressModule.withConfig({
-      trickleSpeed: 200,
-      min: 20,
-      meteor: false
-    })
+bootstrapApplication(AppComponent, {
+  providers: [
+    {
+      provide: NG_PROGRESS_CONFIG,
+      useValue: {
+        trickleSpeed: 200,
+        min: 20,
+        meteor: false
+      }
+    }
   ]
-})
+}).catch(err => console.error(err));
 ```
 
 **NgProgressConfig interface**
