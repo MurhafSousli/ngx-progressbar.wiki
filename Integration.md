@@ -2,7 +2,7 @@ You can integrate any progress bar or spinner by subscribing to `NgProgressRef.s
 
 ```ts
 import { Component, OnInit, OnDestroy } from '@angular/core';
-import { NgProgress, progressRef } from 'ngx-progressbar';
+import { NgProgressModule, NgProgress, progressRef } from 'ngx-progressbar';
 
 @Component({
   selector: 'custom-progress-bar',
@@ -10,7 +10,9 @@ import { NgProgress, progressRef } from 'ngx-progressbar';
    <ng-container *ngIf="progressRef.state | async as state">
       <mat-progress-bar *ngIf="state.active" [value]="state.value"></mat-progress-bar>
    </ng-container>
-  `
+  `,
+  standalone: true,
+  imports: [NgProgressModule]
 })
 export class CustomProgressBar implements OnInit, OnDestroy {
 
