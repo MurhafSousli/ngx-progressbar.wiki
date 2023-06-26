@@ -22,8 +22,6 @@ import { NgProgressModule } from 'ngx-progressbar';
     <button (click)="progressBar.start()">Start</button>
     <button (click)="progressBar.complete()">Complete</button>
   `,
-  styleUrls: ['./app.component.scss'],
-  changeDetection: ChangeDetectionStrategy.OnPush,
   standalone: true,
   imports: [NgProgressModule]
 })
