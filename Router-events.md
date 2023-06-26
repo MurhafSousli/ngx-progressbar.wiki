@@ -5,16 +5,12 @@ Use this plugin to start and complete the progress bar with your router navigati
 ### Usage
 
 ```ts
-import { RouterModule } from '@angular/router';
-import { NgProgressModule } from 'ngx-progressbar';
 import { NgProgressRouterModule } from 'ngx-progressbar/router';
 
-@NgModule({
-  imports: [
-    RouterModule.forRoot(...),
-    NgProgressModule,
-    NgProgressRouterModule
-  ],
+bootstrapApplication(AppComponent, {
+  providers: [
+    importProvidersFrom(NgProgressRouterModule)
+  ]
 })
 ```
 
@@ -42,20 +38,19 @@ See [routing stackblitz](https://stackblitz.com/edit/ngx-progressbar-router)
 
 ```ts
 import { RouterModule, GuardsCheckEnd, NavigationEnd } from '@angular/router';
-import { NgProgressModule } from '@ngx-progressbar/core';
 import { NgProgressRouterModule } from '@ngx-progressbar/router';
 
-@NgModule({
-  imports: [
-    RouterModule.forRoot(),
-    NgProgressModule,
-    NgProgressRouterModule.withConfig({
-      startEvents: [GuardsCheckEnd],
-      completeEvents: [NavigationEnd],
-      delay: 1000,
-      id: 'router-progressbar'
-    });
-  ],
+bootstrapApplication(AppComponent, {
+  providers: [
+    importProvidersFrom(
+      NgProgressHttpModule.withConfig({
+        startEvents: [GuardsCheckEnd],
+        completeEvents: [NavigationEnd],
+        delay: 1000,
+        id: 'router-progressbar'
+      })
+    )
+  ]
 })
 ```
 
