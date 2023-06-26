@@ -11,7 +11,7 @@ bootstrapApplication(AppComponent, {
   providers: [
     importProvidersFrom(NgProgressHttpModule)
   ]
-}).catch(err => console.error(err));
+})
 ```
 
 And just add the progress bar component in your template
@@ -60,7 +60,7 @@ bootstrapApplication(AppComponent, {
       })
     )
   ]
-}).catch(err => console.error(err));
+})
 ```
 
 Or
@@ -78,7 +78,7 @@ bootstrapApplication(AppComponent, {
       }
     }
   ]
-}).catch(err => console.error(err));
+})
 ```
 
 > **NOTE:**
@@ -90,12 +90,15 @@ bootstrapApplication(AppComponent, {
 **Example:** After version v8, ignore all requests that contains `users` in their API
 
 ```ts
-@NgModule({
-  imports: [
-    NgProgressModule,
-    NgProgressHttpModule.withConfig({
-      silentApis: ['users']
-    })
+import { NgProgressHttpModule } from 'ngx-progressbar/http';
+
+bootstrapApplication(AppComponent, {
+  providers: [
+    importProvidersFrom(
+      NgProgressHttpModule.withConfig({
+        silentApis: ['users']
+      })
+    )
   ]
 })
 ```
@@ -113,12 +116,15 @@ https://domain.com/reviews     ===> will NOT be ignored
 > The `matcher` option was introduced in version >= 8
 
 ```ts
-@NgModule({
-  imports: [
-    NgProgressModule,
-    NgProgressHttpModule.withConfig({
-      matcher: `https?:\\/\\/(\\S*\\.)?domain\\.com`
-    })
+import { NgProgressHttpModule } from 'ngx-progressbar/http';
+
+bootstrapApplication(AppComponent, {
+  providers: [
+    importProvidersFrom(
+      NgProgressHttpModule.withConfig({
+        matcher: `https?:\\/\\/(\\S*\\.)?domain\\.com`
+      })
+    )
   ]
 })
 ```
@@ -135,13 +141,16 @@ https://domain.com/reviews/v1/test  ===> will be ignored
 #### Using `matcher` along with `silentApis`
 
 ```ts
-@NgModule({
-  imports: [
-    NgProgressModule,
-    NgProgressHttpModule.withConfig({
-      silentApis: ['v1', 'users'],
-      matcher: `https?:\\/\\/(\\S*\\.)?domain\\.com`
-    })
+import { NgProgressHttpModule } from 'ngx-progressbar/http';
+
+bootstrapApplication(AppComponent, {
+  providers: [
+    importProvidersFrom(
+      NgProgressHttpModule.withConfig({
+        silentApis: ['v1', 'users'],
+        matcher: `https?:\\/\\/(\\S*\\.)?domain\\.com`
+      })
+    )
   ]
 })
 ```
