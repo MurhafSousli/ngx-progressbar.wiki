@@ -54,4 +54,26 @@ bootstrapApplication(AppComponent, {
 })
 ```
 
+Or
+
+```ts
+import { RouterModule, GuardsCheckEnd, NavigationEnd } from '@angular/router';
+import { NgProgressRouterModule, NG_PROGRESS_ROUTER_CONFIG } from '@ngx-progressbar/router';
+
+bootstrapApplication(AppComponent, {
+  providers: [
+    importProvidersFrom(NgProgressHttpModule),
+    {
+      provide: NG_PROGRESS_ROUTER_CONFIG,
+      useValue: {
+        startEvents: [GuardsCheckEnd],
+        completeEvents: [NavigationEnd],
+        delay: 1000,
+        id: 'router-progressbar'
+      }
+    }
+  ]
+})
+```
+
 A list of available router events can be found [here]( https://angular.io/api/router/RouterEvent#subclasses)
