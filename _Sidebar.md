@@ -14,5 +14,3 @@
   * [HttpClient requests](HttpClient-requests)
   * [Router events](Router-events)
 
-- [Migration from v5 to v6](Migration-from-v5-to-v6)
-
