@@ -1,9 +1,9 @@
 If you need more than one the progress bar, just give it a unique `id`
 
 ```html
-<ng-progress id="login-loader"></ng-progress>
-<ng-progress id="posts_Loader"></ng-progress>
-<ng-progress id="mainLoader"></ng-progress>
+<ng-progress id="login-loader"/>
+<ng-progress id="posts_Loader"/>
+<ng-progress id="mainLoader"/>
 ```
 
 Under the hood each progress bar will get a unique progress worker.
