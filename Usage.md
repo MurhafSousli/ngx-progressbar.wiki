@@ -18,7 +18,7 @@ import { NgProgressModule } from 'ngx-progressbar';
 @Component({
   selector: 'app-root',
   template: `
-    <ng-progress #progressBar></ng-progress>
+    <ng-progress #progressBar/>
     <button (click)="progressBar.start()">Start</button>
     <button (click)="progressBar.complete()">Complete</button>
   `,
@@ -37,7 +37,7 @@ import { NgProgressModule, NgProgressComponent } from 'ngx-progressbar';
 @Component({
   selector: 'app-home',
   template: `
-    <ng-progress></ng-progress>
+    <ng-progress/>
   `,
   standalone: true,
   imports: [NgProgressModule]
@@ -60,7 +60,7 @@ import { NgProgressModule, NgProgress, NgProgressRef } from 'ngx-progressbar';
 @Component({
   selector: 'app-home',
   template: `
-    <ng-progress id="myProgress"></ng-progress>
+    <ng-progress id="myProgress"/>
   `,
   standalone: true,
   imports: [NgProgressModule]
