@@ -17,7 +17,7 @@ bootstrapApplication(AppComponent, {
 And just add the progress bar component in your template
 
 ```html
-<ng-progress></ng-progress>
+<ng-progress/>
 ```
 
 Use `NgProgressRouterModule.withConfig({...})` to set the following config
