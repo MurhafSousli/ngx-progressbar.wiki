@@ -7,7 +7,7 @@ Here are the options (inputs, outputs, functions) that you can use with `<ng-pro
 <ng-progress [direction]="'ltr+'" [min]="20" [max]="1" [speed]="200"  [trickleSpeed]="300"
              [spinner]="true" [spinnerPosition]="'left'" [thick]="false" [meteor]="true"
              [color]="'red'" [ease]="'linear'" [fixed]="true"
-             (started)="onStarted()" (complete)="onComplete()"></ng-progress>
+             (started)="onStarted()" (complete)="onComplete()"/>
 ```
 
 | Name                  | Default       | Description                                                |
