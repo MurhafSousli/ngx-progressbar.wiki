@@ -43,7 +43,7 @@ import { NgProgressRouterModule } from '@ngx-progressbar/router';
 bootstrapApplication(AppComponent, {
   providers: [
     importProvidersFrom(
-      NgProgressHttpModule.withConfig({
+      NgProgressRouterModule.withConfig({
         startEvents: [GuardsCheckEnd],
         completeEvents: [NavigationEnd],
         delay: 1000,
@@ -62,7 +62,7 @@ import { NgProgressRouterModule, NG_PROGRESS_ROUTER_CONFIG } from '@ngx-progress
 
 bootstrapApplication(AppComponent, {
   providers: [
-    importProvidersFrom(NgProgressHttpModule),
+    importProvidersFrom(NgProgressRouterModule),
     {
       provide: NG_PROGRESS_ROUTER_CONFIG,
       useValue: {
