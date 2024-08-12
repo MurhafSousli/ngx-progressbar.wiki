@@ -76,4 +76,4 @@ bootstrapApplication(AppComponent, {
 })
 ```
 
-A list of available router events can be found [here]( https://angular.io/api/router/RouterEvent#subclasses)
+A list of available router events can be found [https://angular.dev/guide/routing/router-reference#router-events](https://angular.dev/guide/routing/router-reference#router-events)
