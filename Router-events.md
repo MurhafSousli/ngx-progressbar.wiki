@@ -1,5 +1,3 @@
-## NgProgress + Router 
-
 ### Usage
 
 Use the directive `ngProgressRouter` to start and complete the progress bar with your router navigation.
