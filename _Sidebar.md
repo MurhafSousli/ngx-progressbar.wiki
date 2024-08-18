@@ -22,6 +22,6 @@
 
 - **Automagic features**
 
-  * [HttpClient requests](HttpClient-requests-legacy)
-  * [Router events](Router-events-legacy)
+  * [HttpClient requests](HttpClient-requests-(legacy))
+  * [Router events](Router-events-(legacy))
 
