@@ -14,12 +14,12 @@
 
 **Older version (v11)**
 
-* [Usage](Usage-legacy)
-* [API](APIs-legacy)
-* [Global config](Global-config-legacy)
-* [Multiple progress bar](Multiple-progress-bars-legacy)
-* [Integration](Integration-legacy)
-* [Styling](Styling-legacy)
+* [Usage](Usage-(legacy))
+* [API](APIs-(legacy))
+* [Global config](Global-config-(legacy))
+* [Multiple progress bar](Multiple-progress-bars-(legacy))
+* [Integration](Integration-(legacy))
+* [Styling](Styling-(legacy))
 
 - **Automagic features**
 
