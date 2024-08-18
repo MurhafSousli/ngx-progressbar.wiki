@@ -3,6 +3,7 @@
 * [Home](https://github.com/MurhafSousli/ngx-progressbar/wiki)
 * [Usage](usage)
 * [Integration](integration)
+
 * **Automagic features**
 
   * [HttpClient requests](HttpClient-requests)
