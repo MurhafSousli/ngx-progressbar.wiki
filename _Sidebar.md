@@ -4,6 +4,7 @@
 * [Usage](usage)
 * [Global Options](global-options)
 * [Integration](integration)
+* [Styling](styling)
 
 - **Automagic features**
 
