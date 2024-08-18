@@ -1,5 +1,3 @@
-## NgProgress + Http
-
 The `ngProgressHttp` directive allows you to easily integrate the progress bar with your HTTP requests.
 
 ### Usage
