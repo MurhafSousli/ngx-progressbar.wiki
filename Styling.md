@@ -1,6 +1,6 @@
 To customize the appearance of the progress bar, you can use the following CSS variables / classes
 
-### Available CSS variables
+### CSS variables
 
 | Variable name                     | Default value |
 |-----------------------------------|:--------------|
@@ -13,7 +13,7 @@ To customize the appearance of the progress bar, you can use the following CSS v
 | `--ng-progress-spinner-size`      | 18            |
 
 
-### Available CSS classes
+### CSS classes
 
 | Class name                   | Description                                                                                   |
 |------------------------------|:----------------------------------------------------------------------------------------------|
