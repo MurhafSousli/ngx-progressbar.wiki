@@ -4,7 +4,7 @@
 * [Usage](usage)
 * [Integration](integration)
 
-* **Automagic features**
+- **Automagic features**
 
   * [HttpClient requests](HttpClient-requests)
   * [Router events](Router-events)
