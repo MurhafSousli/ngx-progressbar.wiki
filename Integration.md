@@ -1,5 +1,3 @@
-## Integration
-
 The `ngProgressRef` directive provides a way to integrate the progress bar with other UI components, such as material progress bars.
 
 ### Examples
