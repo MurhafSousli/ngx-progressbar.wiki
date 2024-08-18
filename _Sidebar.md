@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/MurhafSousli/ngx-progressbar/wiki)
 * [Usage](usage)
+* [Global Options](global-options)
 * [Integration](integration)
 
 - **Automagic features**
