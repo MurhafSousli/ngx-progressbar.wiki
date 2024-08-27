@@ -1,6 +1,6 @@
 ## Overview
 
-The progress bar component library provides a simple and customizable way to add progress bars to your application. The library includes the `NgProgress` component, which can be used to display a progress bar in your application.
+The progress bar component library provides a simple and customizable way to add progress bars to your application. The library includes the `NgProgressbar` component, which can be used to display a progress bar in your application.
 
 ## Installation
 
@@ -28,12 +28,12 @@ To add a progress bar to your template and access it directly, use the `<ng-prog
 Alternatively, you can add the progress bar and access the instance using the `@ViewChild` decorator:
 
 ```typescript
-import { NgProgress } from 'ngx-progressbar';
+import { NgProgressbar } from 'ngx-progressbar';
 
 @Component({
   standalone: true,
   selector: 'app-home',
-  imports: [NgProgress],
+  imports: [NgProgressbar],
   template: `
     <ng-progress/>
   `
