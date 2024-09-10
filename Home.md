@@ -1,5 +1,5 @@
 <p align="center">
-  <img height="200px" width="200px" style="text-align: center;" src="https://camo.githubusercontent.com/1bb9fc9f5f3caba0b00dc49dec6448358023647b4aa886e4df2452b82cb25005/68747470733a2f2f72617763646e2e6769746861636b2e636f6d2f4d7572686166536f75736c692f6e67782d70726f67726573736261722f653566333062613333633833363930646133323439656632613636356536313638623863616562312f70726f6a656374732f6e67782d70726f67726573736261722d64656d6f2f7372632f6173736574732f6c6f676f2e737667">
+  <img height="200px" width="200px" style="text-align: center;" src="https://rawcdn.githack.com/MurhafSousli/ngx-progressbar/e5f30ba33c83690da3249ef2a665e6168b8caeb1/projects/ngx-progressbar-demo/src/assets/logo.svg">
   <h1 align="center">Angular Progressbar</h1>
 </p>
 
