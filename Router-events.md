@@ -40,6 +40,8 @@ bootstrapApplication(AppComponent, {
 })
 ```
 
+ > If Typescript complained about `startEvents` or `completeEvents` values with red underlines, don't worry it will compile just fine. optionally, you can use type assertion e.g. `completeEvents: [NavigationEnd] as Type<Event>[]`.
+
 ### NgProgressRouter API
 
 | Name               | Default                                            | Description                                                                   |
