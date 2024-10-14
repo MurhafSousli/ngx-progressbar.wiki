@@ -58,7 +58,6 @@ export class HomeComponent {
 | **[speed]**           |   200    | *Transition speed in ms.*                                  |
 | **[min]**             |    8     | *Progress initial starting value.*                         |
 | **[max]**             |   100    | *Progress maximum value.*                                  |
-| **[ease]**            |  linear  | *Progress [ease function](http://easings.net/).*           |
 | **[spinner]**         |  false   | *Display spinner.*                                         |
 | **[spinnerPosition]** |  right   | *Spinner position. (`right`, `left`).*                     |
 | **[relative]**        |  false   | *Position the progress bar relative to parent.*            |
