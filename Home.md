@@ -6,6 +6,9 @@
 
 A nanoscopic progress bar. Featuring realistic trickle animations to convince your users that something is happening!
 
+> For latest version documentation, see [README](https://github.com/MurhafSousli/ngx-progressbar?tab=readme-ov-file#table-of-contents).
+> This wiki contains documentations for v12 and v11
+
 ### 📚 Get started with the [usage chapter](usage) 📚
 
 #### ⭐ If you think this project is helpful, please give it a star ⭐
