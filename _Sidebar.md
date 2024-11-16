@@ -1,4 +1,4 @@
-**Latest version (v12)**
+**Older version (v12)**
 
 * [Home](https://github.com/MurhafSousli/ngx-progressbar/wiki)
 * [Usage](usage)
